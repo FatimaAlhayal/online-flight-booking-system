@@ -1,0 +1,85 @@
+/* flight-results.css */
+
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+  }
+
+  .fb {
+    color:#f8f9fa;
+    font-size: 20px; 
+  }
+  
+  /* Navigation Bar */
+  .navbar {
+    margin-bottom: 20px;
+    background-color: blue ;
+  }
+  
+  
+  /* Flight Search Section */
+  .flight-search-section {
+    padding: 50px 0;
+  }
+  
+  .flight-search-form {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Flight Results Section */
+  .flight-results-section {
+    padding: 50px 0;
+  }
+  
+  .card {
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .card-body {
+    padding: 20px;
+  }
+  
+  .card-title {
+    font-size: 1.25rem;
+    font-weight: bold;
+  }
+  
+  .card-text {
+    font-size: 1rem;
+    margin-bottom: 10px;
+  }
+  
+  /* Footer */
+  footer {
+    margin-top: 100px;
+  }
+  
+  footer a {
+    text-decoration: none;
+    color: white;
+    text-align: center;
+  }
+  
+  .custom-blue-bg {
+    background-color: blue;
+  }
+
+  footer .container {
+    display: flex;
+    justify-content: center;   
+    align-items: center;       
+    height: 100%;             
+  }
+  
+  footer a:hover {
+    text-decoration: underline;
+  }

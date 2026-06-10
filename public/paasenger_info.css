@@ -1,0 +1,181 @@
+/* Navigation Bar */
+.navbar {
+    margin-bottom: 20px;
+    background-color: blue;
+    width: 100%; 
+    padding: 10px;
+  }
+
+  .fb {
+    color:#f8f9fa;
+    font-size: 20px; 
+  }
+/* Styles for the entire page */
+body {
+    font-family: Arial, sans-serif; /* Sets the font to Arial or sans-serif as fallback */
+    background-color: #f8f9fa; /* Sets a light gray background */
+    margin: 0; /* Removes default margin */
+    padding: 0; /* Removes default padding */
+}
+
+/* the styling of the whole contaier */
+.content-container {
+    max-width: 670px; /* Limits the container width to 800px */
+    margin: 20px auto; /* Centers the container and adds 20px margin on top & bottom */
+    background: #fff; /* Sets background color to white */
+    border-radius: 15px; /* Rounds the corners of the container */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Adds a subtle shadow for depth */
+    padding: 20px; /* Adds spacing inside the container */
+} 
+
+
+/* Header section */
+.header {
+    text-align: center; /* Centers the text */
+    font-weight: bold; /* Makes the text bold */
+    font-size: 18px; /* Sets font size */
+    margin-bottom: 15px; /* Adds space below the header */
+}
+
+.numberSeats {
+    color :#2f80ed;
+    font-size: 18px;
+}
+/* Flight Information */
+.flight-info {
+    display: flex; /* Uses flexbox for layout */
+    justify-content: space-between; /* Spaces out elements evenly */
+    align-items: center; /* Aligns items vertically */
+    font-size: 14px; /* Sets font size */
+    font-weight: bold; /* Makes text bold */
+}
+
+/* Flight icon (airplane symbol) */
+.flight-icon {
+    background-color: #2f80ed; /* Sets background color to blue */
+    color: white; /* Sets text color to white */
+    padding: 8px 12px; /* Adds padding to make it a circle */
+    border-radius: 50%; /* Makes the icon circular */
+    font-size: 16px; /* Sets font size */
+}
+
+/* Seat Map Styling */
+.seat-map {
+    display: grid; /* Uses CSS Grid layout */
+    grid-template-columns: repeat(7, 1fr); /* Creates a 7-column layout */
+    gap: 10px; /* Adds space between seats */
+    justify-content: center; /* Centers the grid */
+    background: #f1f3f5; /* Sets background color */
+    padding: 15px; /* Adds padding around the seat map */
+    border-radius: 10px; /* Rounds the corners */
+}
+
+/* Seat Styling */
+.seat {
+    width: 30px; /* Sets seat width */
+    height: 30px; /* Sets seat height */
+    border-radius: 8px; /* Rounds seat edges */
+    border: 2px solid #2f80ed; /* Adds a blue border */
+    background: transparent; /* Makes background transparent */
+    display: flex; /* Uses flexbox for alignment */
+    align-items: center; /* Centers text vertically */
+    justify-content: center; /* Centers text horizontally */
+    cursor: pointer; /* Changes cursor to pointer when hovered */
+}
+
+/* Styling for selected seats */
+.seat.selected {
+    background-color: #2f80ed; /* Changes background to blue */
+    color: white; /* Sets text color to white */
+}
+
+/* Styling for unavailable seats */
+.seat.unavailable {
+    background: transparent; /* Keeps background transparent */
+    border: none; /* Removes border */
+    cursor: default; /* Disables pointer cursor */
+    color: #ccc; /* Sets text color to light gray */
+}
+
+
+
+/* Individual legend item */
+.legend-item {
+    display: flex; /* Uses flexbox for alignment */
+    align-items: center; /* Aligns items vertically */
+    gap: 5px; /* Adds space between icon and text */
+}
+
+/* Small colored circles in legend */
+.legend-circle {
+    width: 15px; /* Sets circle width */
+    height: 15px; /* Sets circle height */
+    border-radius: 50%; /* Makes it a perfect circle */
+    display: inline-block; /* Ensures it behaves like a block */
+}
+
+
+/* Booking Button */
+.book-button {
+    background-color: #2f80ed; /* Sets button color to blue */
+    color: white; /* Sets text color to white */
+    width: 600px; /* Makes button full width */
+    padding: 12px; /* Adds padding */
+    text-align: center; /* Centers text */
+    border-radius: 10px; /* Rounds button corners */
+    font-size: 16px; /* Sets font size */
+    font-weight: bold; /* Makes text bold */
+    
+}
+
+.book-button1{
+    background-color: #2f80ed; /* Sets button color to blue */
+    color: white; /* Sets text color to white */
+    width: 600px; /* Makes button full width */
+    padding: 12px; /* Adds padding */
+    text-align: center; /* Centers text */
+    border-radius: 10px; /* Rounds button corners */
+    font-size: 16px; /* Sets font size */
+    font-weight: bold; /* Makes text bold */
+}
+
+/* Center Image using CSS Grid */
+.image-container {  
+    display: grid; /* Enables CSS Grid */
+    place-items: center; /* Centers the image both horizontally and vertically */
+    height: 600px; /* Sets container height */
+    width: 1000px; /* Sets container width */
+}
+
+/* Footer */
+footer {
+    margin-top: 100px;
+  }
+  
+  footer a {
+    text-decoration: none;
+    color: white;
+    text-align: center;
+  }
+  
+  .custom-blue-bg {
+    background-color: blue;
+  }
+
+  footer .container {
+    display: flex;
+    justify-content: center;   
+    align-items: center;       
+    height: 100%;             
+  }
+  
+  footer a:hover {
+    text-decoration: underline;
+  }
+
+  
+  .breadcrumb li {
+    display: inline;
+    margin-right: 10px;
+  }
+  

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Passcode</title>
+   <link rel="stylesheet" href="../css/payment.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="container">
+      <p class="fb">Flight Booking</p>
+    </div>
+  </nav>
+
+    <div class="content-container">   
+        <h1>Passcode</h1>  
+        <h3 class="sub-header">Enter Your Passcode to Proceed with the Payment</h3>
+        <p id="ForgetPass">Forget Password</p>
+        
+        <br/><br/>
+        
+        <label for="passcode">Enter Passcode</label>
+        <input type="text" id="passcode">
+        <p id="error-message" style="color: red;"></p>
+        <br/><br/>
+        
+        <div class="containerr">
+        <button class ="content-container" id="submitbtn" onclick="validatePasscode()">Submit</button><br>
+            
+        <a href="orderConf.html">
+        <button class ="content-container" id="contbtn" >Continue</button>  
+        </a>
+        </div>
+        
+    </div>
+    
+     <!-- Footer -->
+  <footer class="custom-blue-bg text-white text-center py-4">
+    <div class="container mt-3">
+      <ul class="breadcrumb">
+        <li class="breadcrumb-item"><a href="home.html" class="text-white">Home</a></li>
+        <li class="breadcrumb-item"><a href="transaction.html" class="text-white">Transaction</a></li>
+        <li class="breadcrumb-item"><a href="account.html" class="text-white">Account</a></li>
+      </ul>
+    </div>
+  </footer>
+
+    <script>
+        function validatePasscode() {
+            let passcode = document.getElementById("passcode").value;
+            let errorMessage = document.getElementById("error-message");
+
+            // Check if the input is exactly 8 digits
+            if (!/^\d{8}$/.test(passcode)) {
+                errorMessage.innerHTML = "Passcode must be exactly 8 digits!";
+            } else {
+                errorMessage.innerHTML = ""; // Clear error message if valid
+                alert("Passcode accepted!");
+                // You can redirect or proceed with form submission here
+            }
+        }
+    </script>
+</body>
+</html>

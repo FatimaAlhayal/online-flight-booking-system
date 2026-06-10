@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>passenger info</title>
+   <link rel="stylesheet" href="../css/paasenger_info.css"projre>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script>
+    $(document).ready(function(){
+        $(".book-button").click(function(){
+            let seatValue = $("#seat").val();
+            alert("Double check your booking seat: " + seatValue);
+        });
+    });
+</script>
+</head>
+<body onload="showSeatSelection()">
+    <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="container">
+      <p class="fb">Flight Booking</p>
+    </div>
+  </nav>
+
+    <div class="content-container">
+        <div class="header"><h2>Passenger Info</h2></div>
+        
+        <div class="flight-info">
+            <span class="numberSeats"><strong>Numbers of seats on this plane</strong></span>
+            <span class="flight-icon">✈</span>
+        </div>
+        
+        <div class="seat-map">
+        <img src="../images/seat.png" alt="Seat Map" style="width: 600px" class="image-container"> 
+        </div>
+        <br>
+        <div class="selected-seat">
+            <span>Selected Seat:</span>
+            <input type="text" id="seat"/>
+        </div>
+        <br>
+        <div><button class="book-button" onclick="showSeatSelection()">click to book</button></div>
+        <br>
+        <a href="Payment.html">
+    <button class="book-button1">Continue</button>
+</a>
+
+    </div>
+     <!-- Footer -->
+  <footer class="custom-blue-bg text-white text-center py-4">
+    <div class="container mt-3">
+      <ul class="breadcrumb">
+        <li class="breadcrumb-item"><a href="home.html" class="text-white">Home</a></li>
+        <li class="breadcrumb-item"><a href="transaction.html" class="text-white">Transaction</a></li>
+        <li class="breadcrumb-item"><a href="account.html" class="text-white">Account</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

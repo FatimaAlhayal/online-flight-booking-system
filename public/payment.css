@@ -1,0 +1,210 @@
+/* Navigation Bar */
+.navbar {
+    margin-bottom: 20px;
+    background-color: blue;
+    width: 100%; 
+    padding: 10px;
+  }
+
+  .fb {
+    color:#f8f9fa;
+    font-size: 20px; 
+  }
+body {
+    font-family: Arial, sans-serif; /* Sets the font to Arial or sans-serif as fallback */
+    background-color: #f8f9fa; /* Sets a light gray background */
+    margin: 0; /* Removes default margin */
+    padding: 0; /* Removes default padding */
+}
+
+
+/* the styling of the whole contaier */
+.content-container {
+    max-width: 670px; /* Limits the container width to 800px */
+    margin: 20px auto; /* Centers the container and adds 20px margin on top & bottom */
+    background: #fff; /* Sets background color to white */
+    border-radius: 15px; /* Rounds the corners of the container */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Adds a subtle shadow for depth */
+    padding: 20px; /* Adds spacing inside the container */
+}
+
+.sub-header {
+    color: #777; /* Sets text color to gray */
+    font-size: 14px; /* Reduces font size */
+    margin-bottom: 10px; /* Adds space below the sub-header */
+}
+
+.payment-option {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* Pushes elements to the left and right */
+    padding: 10px 0;
+    width: 100%;
+}
+
+#radio1 {
+    margin-left: auto; /* Ensures it moves to the right */
+    color: blue; /*color */
+}
+
+#radio2 {
+    margin-left: auto; /* Ensures it moves to the right */
+     color: blue; /*color */
+}
+
+#radio3 {
+    margin-left: auto; /* Ensures it moves to the right */
+    color: blue; /*color */
+}
+
+#paymentBtn {
+    background-color: #007BFF; /* Blue background color */
+    color: white; /* White text color */
+    padding: 15px 30px; /* Padding for button size */
+    border: none; /* Remove default border */
+    border-radius: 5px; /* Rounded corners */
+    font-size: 16px; /* Font size */
+    font-weight: bold; /* Bold text */
+    align-content: center;
+    
+}
+
+
+#ForgetPass {
+    color:#2f80ed;
+}
+
+#submitbtn{
+background-color: #007BFF; /* Blue background color */
+    color: white; /* White text color */
+    padding: 15px 30px; /* Padding for button size */
+    border: none; /* Remove default border */
+    border-radius: 5px; /* Rounded corners */
+    font-size: 16px; /* Font size */
+    font-weight: bold; /* Bold text */
+    align-content: center;
+    
+}
+
+.containerr {
+    text-align: center;
+}
+
+#contbtn{
+    background-color: #007BFF; /* Blue background color */
+    color: white; /* White text color */
+    padding: 15px 30px; /* Padding for button size */
+    border: none; /* Remove default border */
+    border-radius: 5px; /* Rounded corners */
+    font-size: 16px; /* Font size */
+    font-weight: bold; /* Bold text */
+    align-content: center;
+    
+}
+
+.whiteText{
+    color:aliceblue;
+}
+
+
+.conntainer {
+    display: flex;
+    justify-content: center; /* Centers horizontally */
+    align-items: center; /* Centers vertically (if needed) */
+    height: 100px; /* Optional: Makes the container full height */
+}
+
+#deatilBtn {
+    background-color: aliceblue; /* Blue background color */
+    color: black; /* White text color */
+    padding: 15px 30px; /* Padding for button size */
+    border: none; /* Remove default border */
+    border-radius: 5px; /* Rounded corners */
+    font-size: 16px; /* Font size */
+    cursor: pointer;
+}
+
+
+#BookAtrip{
+    background-color: #007BFF; /* Blue background color */
+    color: white; /* White text color */
+    padding: 15px 30px; /* Padding for button size */
+    border: none; /* Remove default border */
+    border-radius: 5px; /* Rounded corners */
+    font-size: 16px; /* Font size */
+    font-weight: bold; /* Bold text */
+    align-content: center;
+    
+}
+
+.refund{
+    background-color:#f9c0c1; /* Blue background color */
+    color: red; /* White text color */
+    padding: 15px 30px; /* Padding for button size */
+    border: none; /* Remove default border */
+    border-radius: 5px; /* Rounded corners */
+    font-size: 16px; /* Font size */
+    font-weight: bold; /* Bold text */
+    align-content: center;
+}
+
+#profile{
+    background-color: #007BFF; /* Blue background color */
+    color: white; /* White text color */
+    padding: 15px 30px; /* Padding for button size */
+    border: none; /* Remove default border */
+    border-radius: 5px; /* Rounded corners */
+    font-size: 16px; /* Font size */
+    font-weight: bold; /* Bold text */
+    align-content: center;
+}
+
+
+.top-nav{
+    text-align: center;
+}
+
+#radio4 {
+    margin-left: auto; /* Ensures it moves to the right */
+    color: blue; /*color */
+}
+
+.fromTo {
+    display: flex; /* Uses flexbox for layout */
+    justify-content: space-between; /* Spaces out elements evenly */
+    align-items: center; /* Aligns items vertically */
+    font-size: 20px; /* Sets font size */
+    font-weight: bold; /* Makes text bold */
+}
+
+/* Footer */
+footer {
+    margin-top: 100px;
+  }
+  
+  footer a {
+    text-decoration: none;
+    color: white;
+    text-align: center;
+  }
+  
+  .custom-blue-bg {
+    background-color: blue;
+  }
+
+  footer .container {
+    display: flex;
+    justify-content: center;   
+    align-items: center;       
+    height: 100%;             
+  }
+  
+  footer a:hover {
+    text-decoration: underline;
+  }
+
+  .breadcrumb li {
+    display: inline;
+    margin-right: 10px;
+  }
+  
